@@ -1,4 +1,4 @@
-# AGENTS — second-brain-diary-gtd-git
+# AGENTS — gtd-second-brain-diary-git
 
 Мета-репозиторий про устройство second-brain, дневника, GTD и git.
 

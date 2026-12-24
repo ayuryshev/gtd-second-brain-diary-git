@@ -1,12 +1,12 @@
-# second-brain-diary-gtd-git — мета second-brain
+# gtd-second-brain-diary-git — мета second-brain
 
 Мета-проект про то, как устроена общая база знаний, дневник, задачи (GTD) и git-работа с ними.
 
-Репозиторий в Gitea (закрытый): https://git.iz-yu.ru/NIOKR/second-brain-diary-gtd-git
+Репозиторий в Gitea (закрытый): https://git.iz-yu.ru/NIOKR/gtd-second-brain-diary-git
 
 Публичные зеркала:
-- GitLab: https://gitlab.com/ayuryshev/second-brain-diary-gtd-git
-- GitHub: https://github.com/ayuryshev/second-brain-diary-gtd-git
+- GitLab: https://gitlab.com/ayuryshev/gtd-second-brain-diary-git
+- GitHub: https://github.com/ayuryshev/gtd-second-brain-diary-git
 
 ## Цель
 
