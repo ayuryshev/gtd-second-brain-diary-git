@@ -6,6 +6,8 @@
 | **VPN** | Собственный VPN и обход блокировок: протоколы, headscale + DERP, клиенты, обход без VPN | https://git.iz-yu.ru/NIOKR/VPN | `~/Work-SPB/VPN` |
 | **VPS** | Выбор VPS/VDS провайдера: критерии, кандидаты, история сбоев, гигиена, инцидент FirstVDS | https://git.iz-yu.ru/NIOKR/VPS | `~/Work-SPB/VPS` |
 | **Music** | Музыка: разборы, находки, интервью, концерты, плейлисты | https://git.iz-yu.ru/NIOKR/Music | `~/Work-SPB/Music` |
+| **Health** | Здоровье: показатели, анализы, врачи, решения (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Health | `~/Work-SPB/Health` |
+| **Koshaken** | Кошакен (кошка): корм, уход, наблюдения (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Koshaken | `~/Work-SPB/Koshaken` |
 | **second-brain-diary-gtd-git** | Мета second-brain: реестр проектов, дневник, GTD, git | https://git.iz-yu.ru/NIOKR/second-brain-diary-gtd-git | `~/Work-SPB/second-brain-diary-gtd-git` |
 
 Организация в Gitea: https://git.iz-yu.ru/NIOKR
