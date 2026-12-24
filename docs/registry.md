@@ -8,6 +8,12 @@
 | **Music** | Музыка: разборы, находки, интервью, концерты, плейлисты | https://git.iz-yu.ru/NIOKR/Music | `~/Work-SPB/Music` |
 | **Health** | Здоровье: показатели, анализы, врачи, решения (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Health | `~/Work-SPB/Health` |
 | **Koshaken** | Кошакен (кошка): корм, уход, наблюдения (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Koshaken | `~/Work-SPB/Koshaken` |
+| **Family** | Семья: хаб личных заметок (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Family | `~/Work-SPB/Family` |
+| **Father** | Отец Александра (дедушка) (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Father | `~/Work-SPB/Father` |
+| **Mother** | Мама (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Mother | `~/Work-SPB/Mother` |
+| **Andrey** | Андрей (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Andrey | `~/Work-SPB/Andrey` |
+| **Senya** | Арсений (Сеня) (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Senya | `~/Work-SPB/Senya` |
+| **Marishka** | Маришка (Марина) (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Marishka | `~/Work-SPB/Marishka` |
 | **gtd-second-brain-diary-git** | Мета second-brain: реестр проектов, дневник, GTD, git | https://git.iz-yu.ru/NIOKR/gtd-second-brain-diary-git | `~/Work-SPB/gtd-second-brain-diary-git` |
 
 Организация в Gitea: https://git.iz-yu.ru/NIOKR
