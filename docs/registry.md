@@ -15,6 +15,7 @@
 | **Senya** | Арсений (Сеня) (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Senya | `~/Work-SPB/Senya` |
 | **Marishka** | Маришка (Марина) (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Marishka | `~/Work-SPB/Marishka` |
 | **2027** | 2027 — планы, цели, важные даты и итоги года (private, только Gitea) | https://git.iz-yu.ru/NIOKR/2027 | `~/Work-SPB/2027` |
+| **Job** | Работа и карьера: текущая ситуация, идеи, поиск, переговоры (private, только Gitea) | https://git.iz-yu.ru/NIOKR/Job | `~/Work-SPB/Job` |
 | **gtd-second-brain-diary-git** | Мета second-brain: реестр проектов, дневник, GTD, git | https://git.iz-yu.ru/NIOKR/gtd-second-brain-diary-git | `~/Work-SPB/gtd-second-brain-diary-git` |
 
 Организация в Gitea: https://git.iz-yu.ru/NIOKR
