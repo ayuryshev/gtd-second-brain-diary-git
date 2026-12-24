@@ -2,7 +2,7 @@
 
 Мета-проект про то, как устроена общая база знаний, дневник, задачи (GTD) и git-работа с ними.
 
-Репозиторий в Gitea: https://git.iz-yu.ru/NIOKR/second-brain-diary-gtd-git (публичный).
+Репозиторий в Gitea: https://git.iz-yu.ru/NIOKR/second-brain-diary-gtd-git (private).
 
 ## Цель
 
